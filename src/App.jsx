@@ -41,7 +41,7 @@ function App() {
         boxShadow: '0 4px 6px rgba(0,0,0,0.1)',
         flexWrap: 'wrap'
       }}>
-        <strong style={{ alignSelf: 'center', marginRight: '10px' }}>Chọn Lab:</strong>
+        <strong style={{ alignSelf: 'center', marginRight: '10px' }}>Danh sách bài Lab:</strong>
         
         <button 
           onClick={() => setActiveLab('lab12')}
